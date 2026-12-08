@@ -4,4 +4,4 @@
 :HL["/logo.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"privacy-policy","s":["_not-found","_global-error","Pokemon-Arena-2D","aetheria-online","aetheria","every-last-grain","pokebonk-offline","pokebonk","pyukumuku","robots.txt","sitemap.xml"]},"h":65600,"c":"$Q2"}]]
-0:{"b":"zzfq1SSXVB9CKInocd6WD","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"xK-U5pQn7ZvZU2Sc978sO","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
